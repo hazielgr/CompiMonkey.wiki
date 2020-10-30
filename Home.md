@@ -15,7 +15,7 @@
 * Jarod de la O - 2018147298
 * *Mario Gudiño Rovira - 2017106391*
 * *Joseph Jiménez - 2016133677*
-* *Ignacio Carazo Nieto - *
+* *Ignacio Carazo Nieto - 2017090425*
 
 
 Octubre, 2020
