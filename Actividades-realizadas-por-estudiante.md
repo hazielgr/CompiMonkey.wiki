@@ -1,6 +1,8 @@
-### Este es un resumen de las bitácoras de cada estudiante ( estilo timesheet ) en términos del tiempo invertido para una
-### actividad específica que impactó directamente el desarrollo del trabajo, de manera breve (no más de una línea) se describe lo que se realizó,
-### la cantidad de horas invertidas y la fecha en la que se realizó. Se deben sumar las horas invertidas por cada estudiante, sean conscientes a la hora de ### realizar esto el profesor determinará si los reportes están acordes al producto entregado. 
-
-
 28/9/2020 Nos reunimos para empezar planificacion del proyecto, se realizo un resumen del enunciado del proyecto, sacamos historias de usuario y comentamos sobre requisitos necesarios para el desarrollo de la etapa inicial (tomamos la decisión de programar en python y realizar un ejecutable que en el futuro podria ser una pagina web)
+
+![Jarod](https://user-images.githubusercontent.com/26424509/98442980-01c56e80-20ce-11eb-8260-adb177ee2da1.png)
+![Joseph](https://user-images.githubusercontent.com/26424509/98443009-320d0d00-20ce-11eb-961f-7485f337b2cd.png)
+![Ignacio](https://user-images.githubusercontent.com/26424509/98443049-80baa700-20ce-11eb-8639-7c2e4c6f16d2.png)
+![haziel](https://user-images.githubusercontent.com/26424509/98443117-e149e400-20ce-11eb-8827-ee2e1d2423fc.png)
+
+
