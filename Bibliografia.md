@@ -1,5 +1,3 @@
-### Bibliografía consultada en todo el proyecto 
-
 
 * [1] Spivak, R., 2015. Let’S Build A Simple Interpreter. Part 7: Abstract Syntax Trees. [online] Ruslan's Blog. Available at: <https://ruslanspivak.com/lsbasi-part7/> [Accessed 10 October 2020].
 
