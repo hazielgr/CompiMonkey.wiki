@@ -1,4 +1,3 @@
-###  descripción detallada, intentos de solución sin éxito, soluciones encontradas con su descripción detallada, recomendaciones, conclusiones y bibliografía consultada para este problema específico.
 # Problema 1. Listas predeterminadas.
 
 El principal problema encontrado fue el no poder crea las listas predeterminadas de los diferentes elementos dentro de los niveles como las bananas, los matches, las tortugas, entre otros. Al no poder crear estas listas de forma que el interprete las reconociera en caso de ser escritas en el notepad se vio afectada la funcionalidad del juego en tanto a la dinámica del uso de for o de movimiento de las tortugas por medio de indice o obtener las posiciones de las bananas también por indice.
